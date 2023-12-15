@@ -3,9 +3,9 @@ Welcome to the QUBE wiki!
 ---
 
 ### Thursday, Dec 14, 2023
-**9:16 PM**
-3D MODELS
-three.MeshMaterial (?)
+**9:16 PM**  
+3D MODELS  
+three.MeshMaterial (?)  
 - make the "backside" shaded (first tried to do this when I started, but couldn't figure it out)
 - play around with background colors to makes the shape pop (ex. block.xyz website)
   - customize color settings (colorblind toggle, sliders, etc)
